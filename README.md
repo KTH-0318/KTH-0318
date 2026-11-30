@@ -2,7 +2,7 @@
 
 ### 데이터를 직접 모으고 만들고, 결과를 원자료와 대조해 검증하는 데이터 분석가
 
-- **스포츠 데이터로 결과를 만들어봤습니다** — KBO 시즌 순위(6/10팀 적중, 우승·준우승 예측)와 NBA 플레이오프(우승팀·파이널 스코어 4-3 적중)를 실제 결과로 검증했습니다
+- **스포츠 데이터로 결과를 만들어봤습니다** — KBO는 기록 수집부터 포아송 회귀 구현까지 진행했고, NBA 플레이오프(우승팀·파이널 스코어 4-3 적중)는 실제 결과로 검증했습니다
 - **스마트시티 문제는 문제 설계부터 합니다** — 경사 반영 보행 네트워크(서울), 다기준 의사결정 파이프라인(대전), 위성 데이터로 지형 효과를 실증한 열섬 진단(부산)까지, 도시마다 다른 접근을 직접 설계했습니다
 - **분석에서 끝내지 않습니다** — 크롤링으로 데이터를 직접 수집하고, 라즈베리파이 + YOLO 시스템을 실제 열람실 72석에 배포·시연한 경험이 있습니다
 
@@ -16,7 +16,7 @@
 
 | 프로젝트 | 핵심 | 검증된 결과 |
 | --- | --- | --- |
-| [KBO 정규시즌 순위 예측](https://github.com/KTH-0318/kbo_win_prediction)  | 크롤링 → 파생변수 설계 → 포아송 회귀 | 순위 6/10 적중 · 우승/준우승 예측 · ρ≈0.87 |
+| [KBO 정규시즌 순위 예측](https://github.com/KTH-0318/kbo_win_prediction)  | 크롤링 → 파생변수 설계 → 포아송 회귀 | 시즌 약 83% 시점의 예측 · 6/10 적중 (당시 순위 기준선 8/10) |
 | [NBA 플레이오프 예측](https://github.com/KTH-0318/nba_win_prediction) | XGBoost 득점 예측 + 몬테카를로 1,000회 | 우승팀(OKC)·파이널 스코어 4-3까지 적중 |
 
 ## Smart City × Spatial Analysis 
@@ -42,10 +42,10 @@
 | --- | --- |
 | [천안 쿨링포그 입지](https://github.com/KTH-0318/Cheonan_coolingfog-priority) | 정답 없는 입지 문제 — 프록시 도시(대전) 역추적 → 행정동 → 150m 헥스 2단계 줌인 |
 | [영천시 교통·복지 사각지대](https://github.com/KTH-0318/Yeongcheon_blindspot_analysis) | 복합 고립지수 설계 + 분위 4등급화 → 정책 우선순위 |
-| [날씨 기반 119 신고 예측](https://github.com/KTH-0318/weather-119-call-prediction) | 3종 앙상블 + TimeSeriesSplit + 자기회귀 순차 예측 (RMSE 5.7) |
+| [날씨 기반 119 신고 예측](https://github.com/KTH-0318/weather-119-call-prediction) | 날씨·신고 데이터 기반 예측 (재점검 중) |
 | [대전 지하철 수요 예측](https://github.com/KTH-0318/Daejeon_subway_demand_forecast) | 스마트카드 + 400m 버퍼 공간변수 결합 → 역별·시간대별 예측 |
 | [보험료 기반 Risk 추정](https://github.com/KTH-0318/insurance_risk_pricing) | 순보험료 → 요율요소 → 상대도·Off-Balancing → 계산기 구현 |
-| [딥페이크 AI 탐지](https://github.com/KTH-0318/deepfake_detection) | video 단위 분할(누수 방지) + EfficientNet 앙상블 + Grad-CAM |
+| [딥페이크 AI 탐지](https://github.com/KTH-0318/deepfake_detection) | 영상 ID 기준 분할 + EfficientNet 앙상블 + Grad-CAM |
 | [1인 가구 배달앱 소비 분석](https://github.com/KTH-0318/delivery_app_regression) | 설문 직접 설계(61명) + 회귀 가설검정 + 모형 진단 |
 | [손상 보도블록 탐지](https://github.com/KTH-0318/sidewalk_damage_detection) | YOLO11n · 1,018장 직접 라벨링 · 보행 보조 활용안 |
 
