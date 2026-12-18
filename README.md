@@ -8,7 +8,7 @@
 
 한남대학교 빅데이터응용학과 (2023.03 ~ 2027.02)
 
-**전체 포트폴리오 (STAR 상세 페이지) → [Notion](https://zany-meeting-aba.notion.site/e6783f9aaedb8289bbbb016f91607fa9)**
+**전체 포트폴리오 (STAR 상세 페이지) → [Notion](https://app.notion.com/p/43983f9aaedb8176bb88da1cbfea5ff1)**
 
 ---
 
@@ -76,4 +76,4 @@
 ##  Contact
 
 - Email: q288712a@gmail.com
-- Portfolio: https://zany-meeting-aba.notion.site/e6783f9aaedb8289bbbb016f91607fa9
+- Portfolio: https://app.notion.com/p/43983f9aaedb8176bb88da1cbfea5ff1
